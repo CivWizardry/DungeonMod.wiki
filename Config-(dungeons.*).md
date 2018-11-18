@@ -12,4 +12,4 @@
 | `dungeons.*.breakAvgTimeSeconds` | The average ammount of time, in seconds, that each block will take to be restored to it's natural state by the DecayDungeon. For example, if this were `15`, then on average the block would be restored to its natural state after 15 seconds. | `10` | `100` |
 | `dungeons.*.breakTimeVarianceSeconds` | To what degree the amount of time it will take before a block placed or broken by a player will be broken. To calculate how long each block will take before it is restored, DungeonMod picks a random number between 0 and `breakTimeVarianceSeconds`, and either subtracts or adds it from `breakAvgTimeSeconds`. In math, where `a=breakAvgTimeSeconds`, `v=breakTimeVarianceSeconds`, and `t` is the time it will take to restore a specific block, `t=a +- rand(0, v)` | `10` | `5` |
 
-![Graph explaining the two variables seen above](https://imgur.com/QVqAi93)
+![Graph explaining the two variables seen above](https://i.imgur.com/QVqAi93.png)
