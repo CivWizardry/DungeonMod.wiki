@@ -1,1 +1,12 @@
-todo
+| Path | Explanation | Default | Example | 
+| --- | --- | --- | --- |
+| `portals.*.type` | Determines the action that will "trigger" the portal, or in other words what the player will need to do to go through the portal to either enter or exit the dungeon. | N/A | `BlockInteract` |
+| `portals.*.entryOrExit` | Determines if the portal is inside a dungeon and can be used to exit it, or if it is outside the dungeon and can be used to enter a dungeon. | `entry` | `exit` |
+| `portals.*.cancelEvent` | If the bukkit event that triggered the portal should be canceled. For example, if the portal is triggered by a block break event, the block will not actually be broken. In other words, if this is `true`, then the action that triggered the portal will be undid in some way. | `false` | `true` |
+| `portals.*.x1`, `.y1`, `.z1` | One of two points that defines the area where the portal is. If the portal is triggered by opening a door (implemented using `type: BlockInteract` and `rightclick: true`), then only opening a door within this area will trigger the portal. | N/A | X: 0, Y:48, Z: 0 |
+| `portals.*.x2`, `.y2`, `.z2` | The other of the two points defining the area where the portal is. If any of these values are left blank the individual value will be assumed to be the same as the first point defining the area. | `.x1`, `.z1`, `.y1` | X: 16, Y: 100,  Z: 16 |
+| `portals.*.spawnX`, `.spawnY`, `.spawnZ` | Where the player that activated the portal will end up after being teleported. | Defined by dungeon | X: 0, Y: 80, Z: 0 |
+| `portals.*.spawnWorld` | The world where the player that activated the portal will spawn. This is ignored if `entryOrExit: entry`. | Defined by dungeon | `world` |
+| `portals.*.world` | The world that contains the portal. If `entryOrExit` is `exit` for this portal, then `dungeon` will take priority over this value. If you want to have a portal inside one dungeon leading to another dungeon, you can say `world: dungeon_[DUNGEON'S NAME]`. | N/A | `world` |
+| `portals.*.dungeon | The dungeon that this portal either leads to (if `entryOrExit` is `entry`) or is inside of (if `entryOrExit` is `exit`). | N/A | `testdungeon` |
+| `portals.*.delaySeconds` | How many seconds that the portal should wait before sending the player that activated it into the dungeon. | 0 | 0.2 |
