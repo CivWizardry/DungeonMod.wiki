@@ -1,6 +1,6 @@
 Once you've added a dungeon to the configuration and either restarted the server or used `/dungeonreloadconfig`, you need to start building the dungeon that players play in. This can be done using the `/dungeonedit` command. 
 
-# The Command
+# The Command(s)
 To enter a dungeon in edit mode, use `/dungeonedit [DUNGEON'S NAME]`. This will teleport you into either the live dungeon if it is a PersistantDungeon, or into a template dungeon that the live dungeon is copied from in the case of a DecayDungeon. 
 
 You will also be given a Construction Helmet. While you're wearing this helmet, you can be inside the template area and outside the normal bounds of the dungeon without being teleported out. If at any time you want to stop editing and exit the dungeon, you can remove the Construction Helmet. If you find yourself trapped inside the dungeon without a Construction Helmet, you can also use the `/dungeonexit` command.
