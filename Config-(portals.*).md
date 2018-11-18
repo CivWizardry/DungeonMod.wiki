@@ -10,3 +10,11 @@
 | `portals.*.world` | The world that contains the portal. If `entryOrExit` is `exit` for this portal, then `dungeon` will take priority over this value. If you want to have a portal inside one dungeon leading to another dungeon, you can say `world: dungeon_[DUNGEON'S NAME]`. | N/A | `world` |
 | `portals.*.dungeon | The dungeon that this portal either leads to (if `entryOrExit` is `entry`) or is inside of (if `entryOrExit` is `exit`). | N/A | `testdungeon` |
 | `portals.*.delaySeconds` | How many seconds that the portal should wait before sending the player that activated it into the dungeon. | 0 | 0.2 |
+
+# `type: BlockInteract` Only
+| Path | Explanation | Default | Example | 
+| --- | --- | --- | --- |
+| `portals.*.rightclick` | If the portal will be triggered by right clicking. Note that due to a quirk in vanilla if this is `true` and `material` is `AIR`, the player will have to right click in the air with an item with a right click action, such as an egg. | `true` | `false` |
+| `portals.*.leftclick` | If the portal will be triggered by left clicking. Leftclicks do not possess this quirk of vanilla. | `true` | `false` |
+| `portals.*.physical` | If the portal will be triggered by actions like stepping on redstone and making it light up, walking on a pressure plate, triggering a tripwire, or jumping on soil to turn it into dirt. | `false` | `true` |
+| `portals.*.material` | Interactions this material will trigger the portal. Using `material: AIR` will trigger the portal if the player interacts with air while in the area, while other materials trigger the portal based on the coordinates of the block. See [the spigot list of materials](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) for the list of names that are valid here. | N/A | `STONE` |
