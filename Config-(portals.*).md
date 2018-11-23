@@ -18,3 +18,18 @@
 | `portals.*.leftclick` | If the portal will be triggered by left clicking. Leftclicks do not possess this quirk of vanilla. | `true` | `false` |
 | `portals.*.physical` | If the portal will be triggered by actions like stepping on redstone and making it light up, walking on a pressure plate, triggering a tripwire, or jumping on soil to turn it into dirt. | `false` | `true` |
 | `portals.*.material` | Interactions this material will trigger the portal. Using `material: AIR` will trigger the portal if the player interacts with air while in the area, while other materials trigger the portal based on the coordinates of the block. See [the spigot list of materials](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) for the list of names that are valid here. | N/A | `STONE` |
+
+# `type: BlockBreak` Only
+| Path | Explanation | Default | Example | 
+| --- | --- | --- | --- |
+| `portals.*.material` | The material of the block to break. See [the spigot list of materials](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) for the list of names that are valid here. | N/A | `STONE` |
+
+# `type: PlayerMove` Only
+| Path | Explanation | Default | Example | 
+| --- | --- | --- | --- |
+| `portals.*.sprinting` | If sprinting through this portal will trigger it. | `true` | `false` |
+| `portals.*.walking` | If walking through this portal, without sneaking or sprinting, will trigger it. | `true` | `false` |
+| `portals.*.sneaking` | If sneaking through this portal will trigger it. | `true` | `false` |
+| `portals.*.triggerMoveInside` | If moving inside this portal, without entering or exiting, will trigger this portal. | `true` | `false` |
+| `portals.*.triggerMoveEnter` | If entering the area of this portal will trigger it. | `true` | `false` |
+| `portals.*.triggerMoveExit` | If exiting the area of this portal will trigger it. For example, if you wanted to make a room that would teleport the player into the dungeon only when they left the room, you would set `triggerMoveInside` and `triggerMoveEnter` to `false`, and leave this as `true`, while also having the area of this portal cover the entire room. | `true` | `false` |
